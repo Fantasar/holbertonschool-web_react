@@ -1,0 +1,1 @@
+Voici mon readme concernant le projet pour Holberton sur TypeScript
